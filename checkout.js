@@ -2,14 +2,15 @@
    /founding/. Step 1 here on the site (plan, name, email, business), step 2
    the card, on Stripe's secure form: embedded in the dialog when the backend
    hands back a client secret, else on Stripe's own checkout page.
-   Any element with data-trial-link="starter|pro|complete" opens it; the page sets
+   Any element with data-trial-link opens it (one plan on sale since 2026-11-13:
+   Pro, shown as "AnyoneNear"; Complete comes with a Piano Project membership); the page sets
    window.AN_FOUNDING = true for founding member prices. */
 (function () {
   var API = "https://citzcbytydvrrqxbzkli.supabase.co/functions/v1/start-trial";
   var FOUNDING = !!window.AN_FOUNDING;
-  var PRICE = FOUNDING ? { starter: 99, pro: 199, complete: 347 } : { starter: 149, pro: 249, complete: 397 };
+  var PRICE = FOUNDING ? { starter: 99, pro: 149, complete: 347 } : { starter: 149, pro: 199, complete: 397 };
   var GROUPS = { starter: 3, pro: 5, complete: 5 };
-  var NAME = { starter: "Starter", pro: "Pro", complete: "Complete" };
+  var NAME = { starter: "Starter", pro: "AnyoneNear", complete: "Complete" };
   var NOTE = { starter: "3 Facebook groups", pro: "5 Facebook groups", complete: "8 Facebook groups + full CRM + follow-up" };
   var DAYS = FOUNDING ? 30 : 14;   // the free trial: 14 days, 30 for founding members
 
@@ -64,8 +65,8 @@
         '<h3 id="co-title">' + (FOUNDING ? "Claim your founding member price" : "Start your free " + DAYS + "-day trial") + '</h3>' +
         '<p class="co-sub">' + (FOUNDING ? "$50 off every month, for life. 30 days free first; cancel anytime in the app." : DAYS + " days free, then your plan. Cancel anytime in the app.") + '</p>' +
         '<div class="co-plans" role="radiogroup" aria-label="Plan">' +
-          ["starter", "pro", "complete"].map(function (p) {
-            return '<label><input type="radio" name="plan" value="' + p + '"><b>' + NAME[p] + ' · $' + PRICE[p] + '/mo</b>' +
+          ["pro"].map(function (p) {
+            return '<label><input type="radio" name="plan" value="' + p + '" checked><b>' + NAME[p] + ' · $' + PRICE[p] + '/mo</b>' +
               '<small>' + NOTE[p] + (FOUNDING ? ' · founding price' : '') + '</small></label>';
           }).join("") +
         '</div>' +
@@ -93,7 +94,7 @@
   });
 
   function details() {
-    var d = { plan: (form.querySelector("input[name=plan]:checked") || {}).value || "starter", founding: FOUNDING, ref: ref };
+    var d = { plan: "pro", founding: FOUNDING, ref: ref };
     ["firstName", "lastName", "email", "business"].forEach(function (k) { d[k] = form.elements[k].value.trim(); });
     d.hasHighLevel = !!form.elements.hasHighLevel.checked;
     return d;
@@ -142,7 +143,7 @@
   }
 
   function open(plan) {
-    var r = form.querySelector("input[value=" + (NAME[plan] ? plan : "starter") + "]"); if (r) r.checked = true;
+    var r = form.querySelector("input[value=pro]"); if (r) r.checked = true;
     err.textContent = "";
     dlg.showModal();
     setTimeout(function () { form.elements.firstName.focus(); }, 30);
@@ -153,6 +154,6 @@
   document.querySelectorAll("[data-trial]").forEach(function (el) { el.hidden = false; });
   // A link straight to the form: /#join, /#join-pro, /#join-complete, /founding/#join
   var h = location.hash, m = /^#join(?:-(starter|pro|complete))?$/.exec(h);
-  if (m) setTimeout(function () { open(m[1] || "starter"); }, 200);
+  if (m) setTimeout(function () { open("pro"); }, 200);
   window.anCheckout = open;
 })();

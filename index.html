@@ -193,7 +193,7 @@ header.site{position:sticky;top:0;z-index:50;background:var(--bg);background:col
 
 /* Pricing */
 .plans{display:grid;gap:20px;align-items:stretch}
-@media (min-width:760px){.plans{grid-template-columns:repeat(3,1fr);max-width:1180px;margin:0 auto}}
+@media (min-width:760px){.plans{grid-template-columns:repeat(2,1fr);max-width:820px;margin:0 auto}}
 #pricing .beta{display:table;margin:24px auto 8px}
 .trial-note{grid-column:1/-1;margin:0;padding:14px 18px;border:1px solid var(--accent);border-radius:14px;background:var(--accent-soft);text-align:center}
 #pricing .small.one-line{max-width:none;text-align:center;margin-left:auto;margin-right:auto}
@@ -411,7 +411,7 @@ h1.stack .trade + br{display:none}
           <a class="btn btn-primary btn-lg" data-trial-link href="#join">Start your free trial</a>
           <a class="btn btn-ghost" data-upgrade-link href="https://anyonenear-app.vercel.app/#/upgrades">Already a customer? Upgrade</a>
         </div>
-        <p class="fineprint">14 days free, then plans from $149/month. Cancel anytime. <a href="#need">Needs a computer that stays on 24/7.</a></p>
+        <p class="fineprint">14 days free, then $199/month. Cancel anytime. <a href="#need">Needs a computer that stays on 24/7.</a></p>
       </div>
 
       <figure class="mock" aria-label="Illustration: a sample Facebook group post asking for an AC company, with a reply AnyoneNear posted automatically">
@@ -591,39 +591,19 @@ h1.stack .trade + br{display:none}
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Pricing</span>
-        <h2 id="pricing-title">Simple monthly plans</h2>
+        <h2 id="pricing-title">One simple plan</h2>
         <p class="lead">Monthly billing. Cancel anytime.</p>
       </div>
 
 
       <div class="plans">
-        <p class="trial-note" data-trial hidden><b>Every plan starts with a free 14-day trial</b> that includes Complete's lead-finding: 8 Facebook groups plus your Groups feed, 300 AI lead checks, the phone app and Messenger AI. When your trial ends, your plan's limits apply. A card is needed to start; your plan begins on day 15 unless you cancel.</p>
-        <p class="req-note"><b>Every plan needs a computer that stays on, with Chrome open and internet 24/7.</b> <a href="#need">Why?</a></p>
+        <p class="trial-note" data-trial hidden><b>It starts with a free 14-day trial</b> with extra lead-finding: 8 Facebook groups plus your Groups feed, 300 AI lead checks, the phone app and Messenger AI. When your trial ends, the plan's limits apply. A card is needed to start; your plan begins on day 15 unless you cancel.</p>
+        <p class="req-note"><b>AnyoneNear needs a computer that stays on, with Chrome open and internet 24/7.</b> <a href="#need">Why?</a></p>
         <p class="req-note"><b>Texting on Complete needs carrier approval (A2P 10DLC).</b> We file it with you on your onboarding call. Carriers decide, it can take weeks, and their fees are passed through. Everything else works while you wait.</p>
-        <article class="plan" aria-labelledby="plan-starter">
-          <div class="plan-top"><h3 id="plan-starter">Starter</h3></div>
-          <div class="price">$149<small>/month</small></div>
-          <div class="per">For owners covering a smaller area</div>
-          <ul class="checks">
-            <li>3 Facebook groups</li>
-            <li>1,000 AI lead checks per month</li>
-            <li>AI-drafted replies with Page tagging</li>
-            <li>Your own lead inbox and phone app</li>
-            <li>Notes and follow-up reminders on every lead</li>
-            <li>Messenger AI that knows your business, with handoff</li>
-            <li>Mobile lead alerts</li>
-            <li>Mention catching</li>
-            <li>Group finder</li>
-            <li>Estimates, payments and jobs won on each lead</li>
-            <li>Monthly report</li>
-          </ul>
-          <a class="btn btn-ghost" data-trial-link="starter" href="#join-starter">Try Starter free for 14 days</a>
-        </article>
-
         <article class="plan featured" aria-labelledby="plan-pro">
-          <div class="plan-top"><h3 id="plan-pro">Pro</h3><span class="badge">More groups</span></div>
-          <div class="price">$249<small>/month</small></div>
-          <div class="per">For owners covering more towns</div>
+          <div class="plan-top"><h3 id="plan-pro">AnyoneNear</h3><span class="badge">Everything to find leads</span></div>
+          <div class="price">$199<small>/month</small></div>
+          <div class="per">For local service businesses finding work in Facebook groups</div>
           <ul class="checks">
             <li>5 Facebook groups</li>
             <li>3,000 AI lead checks per month</li>
@@ -637,16 +617,16 @@ h1.stack .trade + br{display:none}
             <li>Estimates, payments and jobs won on each lead</li>
             <li>Monthly report</li>
           </ul>
-          <a class="btn btn-primary" data-trial-link="pro" href="#join-pro">Try Pro free for 14 days</a>
+          <a class="btn btn-primary" data-trial-link="pro" href="#join-pro">Try it free for 14 days</a>
         </article>
 
         <article class="plan" aria-labelledby="plan-complete" id="plan-complete-card">
-          <div class="plan-top"><h3 id="plan-complete">Complete</h3><span class="badge">Full CRM</span></div>
-          <div class="price">$397<small>/month</small></div>
-          <div class="per">For owners who want every lead followed up</div>
+          <div class="plan-top"><h3 id="plan-complete">Complete</h3><span class="badge">Piano Project members</span></div>
+          <div class="price" style="font-size:1.5rem">With your membership</div>
+          <div class="per">Comes with a Piano Project membership: one seat per trade in your area</div>
           <ul class="checks">
             <li>8 Facebook groups, plus your Groups feed (every group you've joined)</li>
-            <li>Everything in Pro</li>
+            <li>Everything in AnyoneNear</li>
             <li>The full HighLevel CRM: pipelines, email, forms, calendars, websites and more</li>
             <li>Texting from your business number (500 texts a month, once carriers approve your registration)</li>
             <li>Voice AI that calls leads back and books the estimate (150 minutes a month)</li>
@@ -657,14 +637,14 @@ h1.stack .trade + br{display:none}
             <li>Follow-up for every lead source, not just Facebook groups</li>
             <li>A free onboarding call to set it all up</li>
           </ul>
-          <a class="btn btn-ghost" data-trial-link="complete" href="#join-complete">Try Complete free for 14 days</a>
+          <a class="btn btn-ghost" href="https://pianoproject.app/chapters" target="_blank" rel="noopener">See open seats</a>
         </article>
       </div>
 
-      <p class="beta">Joining during the beta? <a href="/founding/">Founding members get $50 off every month, for life, and a 30-day trial.</a></p>
-      <p class="small one-line">AI lead checks are the posts our AI reviews for buying intent. Your limit resets every month on your billing date. If you reach it, lead checks pause until then or until you upgrade. You'll get a heads-up at 80%.</p>
+      <p class="beta">Joining during the beta? <a href="/founding/">Founding members pay $149 a month, for life, with a 30-day trial.</a></p>
+      <p class="small one-line">AI lead checks are the posts our AI reviews for buying intent. Your limit resets every month on your billing date. If you reach it, lead checks pause until then. You'll get a heads-up at 80%.</p>
 
-      <!-- ONE-TIME EXTRAS (2026-10-17: the follow-up tools are part of Complete) -->
+      <!-- ONE-TIME EXTRAS (2026-10-17: the follow-up tools are part of Complete; 2026-11-13: one plan on sale, Complete comes with a Piano Project membership) -->
       <div class="section-head addons-head" id="addons">
         <span class="eyebrow">Extras</span>
         <h2 class="one-line">One-time extras, on any plan</h2>
@@ -719,11 +699,11 @@ h1.stack .trade + br{display:none}
         </details>
         <details>
           <summary>What happens when I hit my lead-check limit?</summary>
-          <p>You'll get a heads-up at 80%. If you reach the limit, lead checks pause until your billing date, when the limit resets, or you can upgrade to Pro or Complete for more.</p>
+          <p>You'll get a heads-up at 80%. If you reach the limit, lead checks pause until your billing date, when the limit resets.</p>
         </details>
         <details data-trial hidden>
           <summary>Is there a free trial?</summary>
-          <p>Yes. Every plan is free for 14 days, with Complete's lead-finding (8 Facebook groups plus your Groups feed) and 300 AI lead checks for the whole trial. When your trial ends, your plan's limits apply. A card is needed to start, and your plan begins on day 15 unless you cancel. If you use up the trial's lead checks early, start your plan from the app to keep going.</p>
+          <p>Yes. It's free for 14 days, with extra lead-finding (8 Facebook groups plus your Groups feed) and 300 AI lead checks for the whole trial. When your trial ends, your plan's limits apply. A card is needed to start, and your plan begins on day 15 unless you cancel. If you use up the trial's lead checks early, start your plan from the app to keep going.</p>
         </details>
         <details>
           <summary>How do I know it's paying off?</summary>

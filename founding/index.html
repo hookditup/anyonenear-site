@@ -39,7 +39,7 @@ h1{font-size:clamp(2rem,4.5vw,2.8rem)}h2{font-size:1.5rem;margin-top:0}h3{font-s
 .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
 .lead{font-size:1.1rem;color:var(--muted);max-width:62ch}
 .grid{display:grid;gap:18px;margin-block:28px}
-@media (min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:760px){.grid{grid-template-columns:repeat(2,1fr);max-width:820px;margin-inline:auto}}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px}
 .card.pick{border-color:var(--accent);box-shadow:0 10px 30px rgba(27,36,51,.08)}
 .price{font-family:"Sora",sans-serif;font-weight:700;font-size:1.6rem;margin:4px 0 8px}
@@ -97,43 +97,33 @@ code{background:var(--surface-2);padding:1px 6px;border-radius:6px;font-size:.9e
   </section>
 
   <div class="grid" id="plans">
-    <article class="card">
-      <h2>Starter</h2>
-      <div class="price">$99<small>/month</small><span class="was">$149</span></div>
+    <article class="card pick">
+      <h2>AnyoneNear <span class="save">Founding price</span></h2>
+      <div class="price">$149<small>/month</small><span class="was">$199</span></div>
       <ul class="checks">
-        <li>3 Facebook groups</li>
-        <li>1,000 AI lead checks per month</li>
+        <li>5 Facebook groups</li>
+        <li>3,000 AI lead checks per month</li>
         <li>Automatic replies that tag your Business Page</li>
         <li>Your own lead inbox, phone app and Messenger AI</li>
         <li>Demand estimate, monthly report and jobs won in dollars</li>
       </ul>
-      <a class="btn btn-ghost" data-trial-link="starter" href="#join">Start Starter free for 30 days</a>
-    </article>
-    <article class="card pick">
-      <h2>Pro <span class="save">Most towns</span></h2>
-      <div class="price">$199<small>/month</small><span class="was">$249</span></div>
-      <ul class="checks">
-        <li>5 Facebook groups</li>
-        <li>3,000 AI lead checks per month</li>
-        <li>Everything in Starter</li>
-      </ul>
-      <a class="btn btn-primary" data-trial-link="pro" href="#join">Start Pro free for 30 days</a>
+      <a class="btn btn-primary" data-trial-link="pro" href="#join">Start free for 30 days</a>
     </article>
     <article class="card">
-      <h2>Complete <span class="save">Full CRM</span></h2>
-      <div class="price">$347<small>/month</small><span class="was">$397</span></div>
+      <h2>Complete <span class="save">Piano Project members</span></h2>
+      <div class="price" style="font-size:1.4rem">With your membership</div>
       <ul class="checks">
         <li>8 Facebook groups, plus your Groups feed</li>
-        <li>Everything in Pro</li>
+        <li>Everything in AnyoneNear</li>
         <li>The full HighLevel CRM</li>
         <li>Texting, Voice AI callbacks, website chat, booking, review requests and Social Planner</li>
         <li>Follow-up for every lead source</li>
         <li>A free onboarding call</li>
       </ul>
-      <a class="btn btn-ghost" data-trial-link="complete" href="#join">Start Complete free for 30 days</a>
+      <a class="btn btn-ghost" href="https://pianoproject.app/chapters" target="_blank" rel="noopener">See open seats</a>
     </article>
   </div>
-  <p class="note">Every trial includes Complete's lead-finding: 8 Facebook groups plus your Groups feed, and 300 AI lead checks. When your trial ends, your plan's limits apply. A card is needed to start; nothing is charged for 30 days. Every plan needs a computer that stays on with Chrome open (<a href="/computer-setup/">why and how</a>).</p>
+  <p class="note">The trial includes extra lead-finding: 8 Facebook groups plus your Groups feed, and 300 AI lead checks. When your trial ends, the plan's limits apply. A card is needed to start; nothing is charged for 30 days. AnyoneNear needs a computer that stays on with Chrome open (<a href="/computer-setup/">why and how</a>).</p>
 
   <section>
     <h2>What founding members get</h2>
@@ -148,7 +138,7 @@ code{background:var(--surface-2);padding:1px 6px;border-radius:6px;font-size:.9e
   <section>
     <h2>Questions</h2>
     <details><summary>What does "for life" mean?</summary><p>Your founding price stays the same for as long as your subscription stays active, even when regular prices change. If you cancel and come back later, regular prices apply.</p></details>
-    <details><summary>Can I switch between Starter, Pro and Complete?</summary><p>Yes, anytime in the app. You keep the founding price ($50 off) on whichever plan you're on.</p></details>
+    <details><summary>Does the founding price change later?</summary><p>No. You keep $149 a month for as long as you stay subscribed.</p></details>
     <details><summary>Do I need a coupon code?</summary><p>No. The founding price is already in the checkout on this page.</p></details>
     <details><summary>What happens after I sign up?</summary><p>You sign in to the AnyoneNear app with your email and a setup wizard walks you through everything: your business, your computer, your services and your groups.</p></details>
   </section>
