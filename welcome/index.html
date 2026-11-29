@@ -91,7 +91,8 @@ code{background:var(--surface-2);padding:1px 6px;border-radius:6px;font-size:.9e
     <p class="eyebrow">You're in</p>
     <h1 id="hi">Welcome to AnyoneNear</h1>
     <p class="lead">Your free trial has started. Three steps and AnyoneNear starts watching your local Facebook groups for people asking for what you do.</p>
-    <div class="note"><b>Watch for two emails:</b> one from <b>AnyoneNear</b> with your Start setup button, and an invite from <b>HighLevel</b> (also called LeadConnector) to set a password for your lead inbox. Set that password; you'll use it to connect your Facebook Page. Check spam if they aren't there.</div>
+    <p id="trial-terms"><b>14 days free, then $199 a month.</b></p>
+    <div class="note"><b>Watch for two emails:</b> one from <b>AnyoneNear</b> with your Start setup button, and an invite from <b>HighLevel</b> (also called LeadConnector) to set a password for your lead inbox. The HighLevel invite can take up to one business day while we build your inbox. Set that password when it arrives; you'll use it to connect your Facebook Page. Check spam if they aren't there.</div>
     <p><a class="btn btn-ghost" href="/start/">See the whole setup, step by step</a></p>
   </section>
 
@@ -100,7 +101,7 @@ code{background:var(--surface-2);padding:1px 6px;border-radius:6px;font-size:.9e
       <p style="margin-top:10px"><a class="btn btn-primary" id="app-link" href="https://anyonenear-app.vercel.app/">Open the app</a></p></li>
     <li><h3>Add the Chrome extension to a computer that stays on</h3><p>Add <a href="https://chromewebstore.google.com/detail/ghdfkkegebedmfamdkjkgogkdocgppoc">AnyoneNear from the Chrome Web Store</a> (it updates itself), then the app's setup wizard connects it in about five minutes. The extension reads your groups from that computer, so it needs to stay on, awake and online.</p>
       <p style="margin-top:10px"><a href="/computer-setup/">How to keep that computer running</a></p></li>
-    <li><h3>Pick your services and groups</h3><p>Tick the services you offer and add the local groups where your customers ask for help. Then tap <b>Test it now</b> to see it working.</p></li>
+    <li><h3>Run your first test</h3><p>When the wizard has your services and local groups, tap <b>Test it now</b>. Your computer opens one of your groups and shows how many posts it read and how many matched your services.</p></li>
   </ol>
 
   <section id="setup-call" hidden>
@@ -108,7 +109,7 @@ code{background:var(--surface-2);padding:1px 6px;border-radius:6px;font-size:.9e
     <p>As a founding member, <a href="/keep-running/">Keep It Running</a> is on us: a 30-minute screen share where we get AnyoneNear up and running with you. We set the computer it runs on to stay awake and keep watching your groups, connect your Facebook Page to your lead inbox, and run a test together. Have that computer ready, signed in to Facebook in Chrome.</p>
     <div class="book"><iframe title="Book your Keep It Running setup call" scrolling="no" id="Rb1tQfFCYVTBwJ0gIGB7_booking"></iframe></div>
   </section>
-  <p id="kir-paid">Would you rather we did the setup for you? <a href="/keep-running/">Keep It Running</a> is a short call where we set up the computer and the extension together.</p>
+  <p id="kir-paid">Would you rather we did the setup for you? <a href="/keep-running/">Keep It Running</a> ($99, one time) is a short call where we set up the computer and the extension together.</p>
   <p class="lead" style="font-size:1rem">Questions? Tap 💬 <b>Feedback</b> at the top of the app and choose "Ask a question".</p>
 </main>
 
@@ -149,6 +150,7 @@ code{background:var(--surface-2);padding:1px 6px;border-radius:6px;font-size:.9e
       if (okEmail) pre.set("email", email);
       document.getElementById("Rb1tQfFCYVTBwJ0gIGB7_booking").src = src + (pre.toString() ? "?" + pre : "");
       document.getElementById("setup-call").hidden = false;
+      document.getElementById("trial-terms").innerHTML = "<b>30 days free, then $149 a month</b>, your founding price for life.";
       document.getElementById("kir-paid").hidden = true;
       var s = document.createElement("script"); s.src = "https://link.hookditup.com/js/form_embed.js"; document.body.appendChild(s);
     }
